@@ -42,7 +42,7 @@ export const Footer = () => {
       <div className="max-container relative z-10 flex flex-col gap-24">
         {/* Large Brand Mark */}
         <div className="flex flex-col md:flex-row justify-between items-end gap-12 px-4 md:px-0">
-           <h2 className="text-8xl md:text-[12vw] font-serif font-bold leading-[0.7] tracking-tighter opacity-10 select-none" aria-hidden="true">
+           <h2 className="text-[24vw] md:text-[18vw] font-serif font-bold leading-[0.75] tracking-tighter opacity-15 select-none" aria-hidden="true">
              {profile.name.split(' ')[0]}
            </h2>
            <div className="flex flex-col gap-4 text-right max-w-xs">
@@ -76,7 +76,7 @@ export const Footer = () => {
                 </li>
                 <li className="flex flex-col gap-1 md:gap-2">
                   <span className="text-xs md:text-base font-bold font-serif">{t.footer.discipline2}</span>
-                  <span className="text-[8px] md:text-[10px] uppercase text-muted-foreground tracking-widest leading-relaxed font-medium">Scikit-learn, TensorFlow, PyTorch</span>
+                  <span className="text-[8px] md:text-[10px] uppercase text-muted-foreground tracking-widest leading-relaxed font-medium">Python, Pandas, PostgreSQL, Docker</span>
                 </li>
              </ul>
           </div>

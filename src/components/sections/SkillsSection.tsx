@@ -3,13 +3,13 @@
 import { motion } from "motion/react";
 import { techStack, skills, type TechDomain } from "@/data/techstack";
 import { useTranslation } from "@/hooks/useTranslation";
-import { Terminal, Cpu, LayoutPanelLeft, Network, ShieldCheck } from "lucide-react";
+import { Terminal, Cpu, LayoutPanelLeft, Network, ShieldCheck, Database } from "lucide-react";
 import { useState } from "react";
 import Image from "next/image";
 
 type DomainFilter = TechDomain | "all";
 
-const DOMAIN_FILTERS: DomainFilter[] = ["all", "web", "ai_ml", "data_science", "data_engineer"];
+const DOMAIN_FILTERS: DomainFilter[] = ["all", "web", "data_science", "data_engineer", "infra"];
 
 export const SkillsSection = () => {
   const { t } = useTranslation();
@@ -25,6 +25,7 @@ export const SkillsSection = () => {
       case "LayoutPanelLeft": return LayoutPanelLeft;
       case "Cpu": return Cpu;
       case "Network": return Network;
+      case "Database": return Database;
       case "ShieldCheck": return ShieldCheck;
       default: return Terminal;
     }

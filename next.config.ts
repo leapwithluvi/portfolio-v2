@@ -38,6 +38,10 @@ const nextConfig: NextConfig = {
       {
         protocol: "https",
         hostname: "railway.com",
+      },
+      {
+        protocol: "https",
+        hostname: "opengraph.githubassets.com",
       }
     ],
   },

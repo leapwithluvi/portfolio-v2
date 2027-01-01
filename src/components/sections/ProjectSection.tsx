@@ -39,14 +39,13 @@ export const ProjectSection: React.FC = () => {
           <div className="h-px w-12 bg-accent/50" aria-hidden="true" />
         </div>
 
-        {/* PERUBAHAN UTAMA: Diubah menjadi grid-cols-1 untuk semua ukuran layar agar 1 proyek tampil penuh */}
-        <div className="grid grid-cols-1 gap-px bg-border border border-border">
-          {projects.slice(0, 1).map((project, index) => (
+        {/* Featured Selection: 2-column grid on desktop showcasing top 2 projects */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-px bg-border border border-border">
+          {projects.slice(0, 2).map((project, index) => (
             <Link
               key={project.nameProject}
               href={`/projects/${project.slug}`}
-              // Mengubah aspect-square/4:3 menjadi aspect-video di desktop agar layout 1 baris penuh terlihat sangat estetik dan proporsional
-              className="bg-background group relative aspect-square md:aspect-video lg:aspect-3/1 overflow-hidden flex flex-col p-8 md:p-12 hover:bg-muted/5 transition-all duration-700 hover:scale-[1.005] hover:shadow-2xl hover:shadow-accent/5"
+              className="bg-background group relative aspect-square md:aspect-video lg:aspect-4/3 overflow-hidden flex flex-col p-8 md:p-12 hover:bg-muted/5 transition-all duration-700 hover:scale-[1.005] hover:shadow-2xl hover:shadow-accent/5"
             >
               <motion.div
                 initial={{
@@ -73,12 +72,11 @@ export const ProjectSection: React.FC = () => {
                     <div className="text-meta uppercase tracking-widest text-accent font-bold">
                       {project.classification}
                     </div>
-                    <h3 className="text-4xl md:text-5xl lg:text-7xl font-serif font-bold group-hover:text-accent transition-colors leading-none tracking-tighter">
+                    <h3 className="text-3xl md:text-4xl lg:text-5xl font-serif font-bold group-hover:text-accent transition-colors leading-none tracking-tighter">
                       {project.nameProject}
                     </h3>
                   </div>
 
-                  {/* Memperlebar max-w-sm menjadi max-w-xl agar teks deskripsi tidak terlalu menumpuk ke bawah saat wadahnya sudah lebar */}
                   <p className="text-muted-foreground text-sm line-clamp-2 max-w-xl leading-relaxed">
                     {project.deskProject}
                   </p>

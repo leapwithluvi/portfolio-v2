@@ -10,13 +10,13 @@ type TechCategory =
     | "database" 
     | "devops"   
     | "library"  
-    | "ai_ml";
+    | "data";
 
 /**
  * Domain filters shown in the Skills section.
- * A tech can belong to multiple domains (e.g. Python -> ai_ml + data_science + data_engineer).
+ * A tech can belong to multiple domains (e.g. Python -> data_science + data_engineer).
  */
-export type TechDomain = "web" | "ai_ml" | "data_science" | "data_engineer";
+export type TechDomain = "web" | "data_science" | "data_engineer" | "infra";
 
 interface TechStack {
     name: string;
@@ -51,7 +51,7 @@ export const techStack: TechStack[] = [
     type: "Programming Language",
     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
     url: "https://www.python.org/",
-    domains: ["ai_ml", "data_science", "data_engineer"],
+    domains: ["data_science", "data_engineer"],
   },
 
   // --- FRONTEND ---
@@ -189,7 +189,7 @@ export const techStack: TechStack[] = [
     type: "Cloud Platform",
     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg",
     url: "https://vercel.com/",
-    domains: ["web"],
+    domains: ["web", "infra"],
   },
   {
     name: "Railway",
@@ -197,131 +197,147 @@ export const techStack: TechStack[] = [
     type: "Cloud Platform",
     logo: "https://railway.com/brand/logo-dark.svg",
     url: "https://railway.app/",
-    domains: ["web"],
+    domains: ["web", "infra"],
+  },
+  {
+    name: "Grafana",
+    category: "devops",
+    type: "Monitoring & Observability",
+    logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg",
+    url: "https://grafana.com/",
+    domains: ["infra"],
+  },
+  {
+    name: "Prometheus",
+    category: "devops",
+    type: "Monitoring & Alerting",
+    logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg",
+    url: "https://prometheus.io/",
+    domains: ["infra"],
+  },
+  {
+    name: "Linux",
+    category: "devops",
+    type: "Operating System",
+    logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg",
+    url: "https://www.kernel.org/",
+    domains: ["infra"],
+  },
+  {
+    name: "Ubuntu",
+    category: "devops",
+    type: "Linux Server OS",
+    logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg",
+    url: "https://ubuntu.com/",
+    domains: ["infra"],
+  },
+  {
+    name: "LiteSpeed",
+    category: "devops",
+    type: "Web Server (CyberPanel)",
+    logo: "/images/tech/litespeed.svg",
+    url: "https://www.litespeedtech.com/",
+    domains: ["web", "infra"],
+  },
+  {
+    name: "Nginx",
+    category: "devops",
+    type: "Web Server & Reverse Proxy",
+    logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg",
+    url: "https://nginx.org/",
+    domains: ["web", "infra"],
+  },
+  {
+    name: "Bash",
+    category: "devops",
+    type: "Shell Scripting",
+    logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg",
+    url: "https://www.gnu.org/software/bash/",
+    domains: ["infra"],
   },
 
-  // --- AI & ML ---
-  {
-    name: "PyTorch",
-    category: "ai_ml",
-    type: "Machine Learning Framework",
-    logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg",
-    url: "https://pytorch.org/",
-    domains: ["ai_ml"],
-  },
-  {
-    name: "TensorFlow",
-    category: "ai_ml",
-    type: "Machine Learning Framework",
-    logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg",
-    url: "https://www.tensorflow.org/",
-    domains: ["ai_ml"],
-  },
+  // --- DATA SCIENCE & ENGINEERING ---
   {
     name: "Scikit-learn",
-    category: "ai_ml",
-    type: "Machine Learning Library",
+    category: "data",
+    type: "Data Science Library",
     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg",
     url: "https://scikit-learn.org/",
-    domains: ["ai_ml", "data_science"],
-  },
-  {
-    name: "Keras",
-    category: "ai_ml",
-    type: "Deep Learning API",
-    logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg",
-    url: "https://keras.io/",
-    domains: ["ai_ml"],
+    domains: ["data_science"],
   },
   {
     name: "NumPy",
-    category: "ai_ml",
+    category: "data",
     type: "Scientific Computing Library",
     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg",
     url: "https://numpy.org/",
-    domains: ["ai_ml", "data_science"],
+    domains: ["data_science"],
   },
   {
     name: "SciPy",
-    category: "ai_ml",
+    category: "data",
     type: "Scientific Computing Library",
     logo: "https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/scipy.svg",
     url: "https://scipy.org/",
-    domains: ["ai_ml", "data_science"],
+    domains: ["data_science"],
   },
   {
     name: "Pandas",
-    category: "ai_ml",
+    category: "data",
     type: "Data Analysis Library",
     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg",
     url: "https://pandas.pydata.org/",
-    domains: ["ai_ml", "data_science", "data_engineer"],
+    domains: ["data_science", "data_engineer"],
   },
   {
     name: "Matplotlib",
-    category: "ai_ml",
+    category: "data",
     type: "Data Visualization Library",
     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg",
     url: "https://matplotlib.org/",
-    domains: ["ai_ml", "data_science"],
+    domains: ["data_science"],
   },
   {
     name: "Seaborn",
-    category: "ai_ml",
+    category: "data",
     type: "Data Visualization Library",
     logo: "https://raw.githubusercontent.com/mwaskom/seaborn/master/doc/_static/logo-mark-lightbg.svg",
     url: "https://seaborn.pydata.org/",
-    domains: ["ai_ml", "data_science"],
-  },
-  {
-    name: "OpenCV",
-    category: "ai_ml",
-    type: "Computer Vision Library",
-    logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg",
-    url: "https://opencv.org/",
-    domains: ["ai_ml"],
+    domains: ["data_science"],
   },
   {
     name: "Google Colab",
-    category: "ai_ml",
+    category: "data",
     type: "Cloud Notebook Environment",
     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecolab/googlecolab-original.svg",
     url: "https://colab.research.google.com/",
-    domains: ["ai_ml", "data_science"],
+    domains: ["data_science"],
   },
   {
     name: "Jupyter Notebook",
-    category: "ai_ml",
+    category: "data",
     type: "Data Science Environment",
     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg",
     url: "https://jupyter.org/",
-    domains: ["ai_ml", "data_science"],
+    domains: ["data_science"],
   },
   {
     name: "Kaggle",
-    category: "ai_ml",
+    category: "data",
     type: "Data Science Platform",
     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kaggle/kaggle-original.svg",
     url: "https://www.kaggle.com/",
-    domains: ["ai_ml", "data_science"],
-  },
-  {
-    name: "Ollama",
-    category: "ai_ml",
-    type: "Local LLM Framework",
-    logo: "https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/ollama.svg",
-    url: "https://ollama.com/",
-    domains: ["ai_ml"],
+    domains: ["data_science"],
   },
 
-  // --- DATA ENGINEERING ---
+  // --- CONTAINERIZATION ---
   {
     name: "Docker",
     category: "devops",
     type: "Containerization Platform",
     logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg",
     url: "https://www.docker.com/",
-    domains: ["web", "data_engineer"],
+    domains: ["web", "data_engineer", "infra"],
   },
   // {
   //   name: "Apache Airflow",
@@ -358,7 +374,7 @@ export const techStack: TechStack[] = [
 ];
 
 export interface Skill {
-  titleKey: "frontend" | "backend" | "aiml" | "infra";
+  titleKey: "frontend" | "backend" | "data" | "infra";
   category: TechCategory | TechCategory[];
   icon: string; // lucide icon name or type
   skills: string[];
@@ -378,15 +394,15 @@ export const skills: Skill[] = [
     skills: ["Node.js", "Express.js", "NestJS", "PostgreSQL", "MySQL", "Supabase", "Prisma"],
   },
   {
-    titleKey: "aiml",
-    category: "ai_ml",
-    icon: "Network",
-    skills: ["Python", "TensorFlow", "PyTorch", "OpenCV", "Pandas", "NumPy"],
+    titleKey: "data",
+    category: "data",
+    icon: "Database",
+    skills: ["Python", "Pandas", "NumPy", "SciPy", "Scikit-learn", "Matplotlib", "Seaborn", "SQL", "Jupyter Notebook"],
   },
   {
     titleKey: "infra",
     category: "devops",
     icon: "ShieldCheck",
-    skills: ["Git", "GitHub", "Vercel", "Railway", "Docker", "Postman"],
+    skills: ["Linux", "Ubuntu Server", "LiteSpeed", "CyberPanel", "Nginx", "Docker", "Grafana", "Prometheus", "Bash", "Git", "GitHub", "Vercel", "Railway"],
   },
 ];

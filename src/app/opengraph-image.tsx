@@ -52,7 +52,7 @@ export default function OpengraphImage() {
               color: "#8AAFBF",
             }}
           >
-            Fullstack · AI · Machine Learning
+            Fullstack · Data Science · Data Engineering
           </div>
         </div>
       </div>

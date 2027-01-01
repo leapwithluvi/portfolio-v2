@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ls-grad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00B5E2" />
+      <stop offset="100%" stop-color="#0077C8" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M36.5 4L10 36.5H29.5L23.5 60L54 26.5H34.5L36.5 4Z"
+    fill="url(#ls-grad)"
+  />
+  <path
+    d="M36.5 4L29.5 36.5H10L36.5 4Z"
+    fill="#38D4F5"
+    fill-opacity="0.35"
+  />
+</svg>

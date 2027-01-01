@@ -27,28 +27,29 @@ export const ExperienceSection = () => {
         <div className="flex flex-col gap-0 border-t border-border">
           {experiences.map((exp, index) => {
             // Get translations for this specific company
-            const companyKey = exp.company.split(" ")[0].toLowerCase();
+            const companyKey =
+              exp.translationKey || exp.company.split(" ")[0].toLowerCase();
             const companyData = (
               t.experience as unknown as Record<string, Record<string, string>>
             )[companyKey];
 
-            return (
-              <motion.a
-                key={index}
-                href={exp.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                initial={{
-                  opacity: 0,
-                  y:
-                    typeof window !== "undefined" && window.innerWidth < 768
-                      ? 0
-                      : 20,
-                }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                className="group grid grid-cols-1 lg:grid-cols-12 gap-8 py-12 md:py-20 border-b border-border items-start hover:bg-muted/30 transition-colors duration-500 cursor-pointer relative"
-              >
+            const motionProps = {
+              initial: {
+                opacity: 0,
+                y:
+                  typeof window !== "undefined" && window.innerWidth < 768
+                    ? 0
+                    : 20,
+              },
+              whileInView: { opacity: 1, y: 0 },
+              viewport: { once: true },
+            };
+
+            const baseClassName =
+              "group grid grid-cols-1 lg:grid-cols-12 gap-8 py-12 md:py-20 border-b border-border items-start hover:bg-muted/30 transition-colors duration-500 relative";
+
+            const cardContent = (
+              <>
                 <div
                   className="lg:col-span-1 text-meta opacity-60 group-hover:opacity-100 transition-opacity font-mono"
                   aria-hidden="true"
@@ -71,11 +72,13 @@ export const ExperienceSection = () => {
                     )}
                     <h3 className="text-4xl font-serif font-bold group-hover:text-accent transition-colors flex items-start gap-2">
                       {exp.company}
-                      <ArrowUpRight
-                        size={18}
-                        className="opacity-0 -translate-y-1 translate-x-1 group-hover:opacity-100 group-hover:translate-y-0 group-hover:translate-x-0 transition-all duration-300 text-accent shrink-0 mt-2"
-                        aria-hidden="true"
-                      />
+                      {exp.link && (
+                        <ArrowUpRight
+                          size={18}
+                          className="opacity-0 -translate-y-1 translate-x-1 group-hover:opacity-100 group-hover:translate-y-0 group-hover:translate-x-0 transition-all duration-300 text-accent shrink-0 mt-2"
+                          aria-hidden="true"
+                        />
+                      )}
                     </h3>
                   </div>
 
@@ -114,7 +117,32 @@ export const ExperienceSection = () => {
                     ))}
                   </div>
                 </div>
-              </motion.a>
+              </>
+            );
+
+            if (exp.link) {
+              return (
+                <motion.a
+                  key={index}
+                  href={exp.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  {...motionProps}
+                  className={`${baseClassName} cursor-pointer`}
+                >
+                  {cardContent}
+                </motion.a>
+              );
+            }
+
+            return (
+              <motion.div
+                key={index}
+                {...motionProps}
+                className={baseClassName}
+              >
+                {cardContent}
+              </motion.div>
             );
           })}
         </div>

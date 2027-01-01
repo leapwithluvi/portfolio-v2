@@ -22,6 +22,41 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "storycraft-skills",
+    nameProject: "StoryCraft Skills",
+    classification: "Agentic Workflow & Skills",
+    role: "Creator & Author",
+    deskProject:
+      "A structured collection of AI agent skills for end-to-end novel writing and storytelling methodology — from premise and character architecture to scene drafting and continuity tracking.",
+    longDescription: `## About The Project
+
+**StoryCraft Skills** is an open-source collection of structured agent skills engineered to turn AI coding agents into disciplined storytelling collaborators for long-form fiction and novel writing.
+
+### The Problem
+
+Using general-purpose AI tools to write long-form fiction often results in inconsistent plots, flat character arcs, and uncontrolled tone drift because the model lacks a structured production workflow.
+
+### The Solution
+
+StoryCraft Skills introduces a **phase-gated literary methodology** with specialized modules—such as \`using-storycraft\` and \`Novel Character Architect\`—enforcing clear planning documentation, approval gates, character bible consistency, and scene-by-scene continuity tracking.
+
+### Agent & CLI Integration
+
+Designed to plug directly into agent skill environments and CLI workflows, enabling writers and developers to clone, extend, and run structured creative production pipelines right from their workspace.`,
+    status: "Completed",
+    year: "2026",
+    linkRepo: "https://github.com/leapwithluvi/storycraft-skills",
+    srcImg: "https://opengraph.githubassets.com/1/leapwithluvi/storycraft-skills",
+    imgAlt: "StoryCraft Skills",
+    stacks: [
+      "Markdown",
+      "Agent Skills",
+      "Prompt Architecture",
+      "Workflow Design",
+      "CLI Integration",
+    ],
+  },
+  {
     slug: "nexus-ai",
     nameProject: "Nexus AI",
     classification: "Intelligent Interface",

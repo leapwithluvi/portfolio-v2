@@ -19,11 +19,11 @@ export const id = {
     environment: "Lingkungan",
     connect: "Hubungkan",
     rights: "HAK CIPTA DILINDUNGI",
-    tagline: "Fullstack Web Developer & AI/ML Enthusiast yang mendorong batas-batas rekayasa web dan integrasi AI. Merancang pengalaman digital premium dengan presisi.",
+    tagline: "Fullstack Web Developer & Data Engineering Enthusiast yang membangun sistem web skalabel, pipeline data, dan infrastruktur server yang andal.",
     status: "Semua Sistem Beroperasi Normal",
     credit: "Dirancang dan Dibangun oleh leapwithluvi.",
     discipline1: "Rekayasa Web",
-    discipline2: "AI / Pembelajaran Mesin"
+    discipline2: "Data Science & Data Engineering"
   },
   hero: {
     title: "Luvi Aprilyansyah Gabriel.",
@@ -60,18 +60,18 @@ export const id = {
     description: "Arsitektur berperforma tinggi yang dibangun dengan alat terbaik di industri.",
     frontend: "Front-End",
     backend: "Back-End",
-    aiml: "AI & Kecerdasan Buatan",
+    data: "Data Science & Engineering",
     infra: "Infrastruktur",
     frontendDesc: "Merancang antarmuka pengguna yang imersif dengan fokus pada kesempurnaan piksel, desain gerak, dan arsitektur responsif.",
     backendDesc: "Membangun sistem sisi server yang kokoh, API yang skalabel, dan skema database aman untuk aplikasi dengan konkurensi tinggi.",
-    aimlDesc: "Mengimplementasikan sistem cerdas melalui jaringan saraf, visi komputer, dan pemodelan prediktif berbasis data.",
-    infraDesc: "Mengelola lingkungan cloud, pipa CI/CD, dan pengujian otomatis untuk pengiriman perangkat lunak yang andal.",
+    dataDesc: "Merancang alur kerja data yang andal, analisis data eksploratif, visualisasi statistik, dan pipeline database terstruktur.",
+    infraDesc: "Mengelola server Linux, kontainerisasi, monitoring sistem dengan Grafana & Prometheus, serta deployment perangkat lunak yang andal.",
     filters: {
       all: "Semua",
       web: "Web",
-      ai_ml: "AI / ML",
       data_science: "Data Science",
-      data_engineer: "Data Engineer"
+      data_engineer: "Data Engineer",
+      infra: "Infrastruktur"
     }
   },
   testimonials: {
@@ -98,6 +98,13 @@ export const id = {
     badge: "Perjalanan Karir",
     title: "Kerja & Pengalaman",
     description: "Jejak terdokumentasi dari evolusi profesional saya, berfokus pada pembangunan sistem performa tinggi dan eksplorasi batas integrasi AI.",
+    bhayangkara: {
+      detail1: "Pengembangan SIMRS Khanza Custom: Membangun dan menyesuaikan fitur serta modul SIMRS Khanza sesuai kebutuhan operasional dan klinis rumah sakit.",
+      detail2: "Application Support SIMRS: Menangani troubleshooting, penyelesaian kendala aplikasi, dan dukungan operasional harian bagi pengguna SIMRS di berbagai unit rumah sakit.",
+      detail3: "Infrastruktur Server & Monitoring: Membangun, mengonfigurasi, dan mengelola server serta memasang sistem monitoring server menggunakan Grafana dan Prometheus.",
+      detail4: "IT Support & Operasional Teknis: Membantu pemasangan CCTV, menangani gangguan printer dan perangkat keras, serta menyelesaikan berbagai kendala teknis operasional.",
+      summary: "Menghadirkan solusi IT rumah sakit secara menyeluruh mulai dari pengembangan SIMRS Khanza custom, application support, pengelolaan server dan monitoring, hingga dukungan IT operasional."
+    },
     rivolta: {
       detail1: "Enterprise CMS Development: Membangun arsitektur backend menggunakan Node.js, Express.js, dan Prisma ORM. Mengimplementasikan sistem RBAC untuk manajemen akses pengguna dan memastikan integritas data pada aset konten dinamis.",
       detail2: "SaaS Platform Development: Bertanggung jawab mengembangkan fitur end-to-end (frontend & backend) menggunakan React.js dan Express.js, memastikan performa aplikasi yang responsif dan skalabel.",
@@ -105,10 +112,27 @@ export const id = {
       summary: "Memperoleh pengalaman langsung dalam pengembangan full-stack, memperkuat keterampilan dalam web modern untuk menghasilkan solusi perangkat lunak berkualitas tinggi."
     }
   },
+  ventures: {
+    badge: "Didirikan & Dibangun",
+    title: "Ventures & Inisiatif",
+    description: "Produk independen dan studio layanan digital yang saya dirikan serta jalankan secara end-to-end.",
+    statusActive: "Aktif",
+    visitWebsite: "Kunjungi Website",
+    kisah: {
+      category: "Startup · Produk SaaS",
+      role: "Founder & Solo Developer",
+      description: "Editor menulis berbasis web untuk penulis novel dan web novel berseri dengan Lore Bible otomatis dan AI Continuity Checker bersumber kutipan naskah."
+    },
+    altareka: {
+      category: "Jasa Pembuatan Website",
+      role: "Founder & Lead Developer",
+      description: "Jasa pembuatan website custom secara end-to-end untuk UMKM hingga perusahaan skala besar (PT) — mulai dari company profile, landing page, hingga aplikasi web sesuai kebutuhan bisnis."
+    }
+  },
   certificates: {
     badge: "Keahlian Terverifikasi",
     title: "Sertifikasi",
-    description: "Kumpulan keahlian saya yang divalidasi oleh pemimpin industri global, mencakup Machine Learning, AI, dan Fullstack Engineering."
+    description: "Kumpulan keahlian saya yang divalidasi oleh pemimpin industri global, mencakup Data Science, Cloud, dan Fullstack Engineering."
   },
   contact: {
     badge: "Hubungi Saya",

@@ -19,11 +19,11 @@ export const en = {
     environment: "Environment",
     connect: "Connect",
     rights: "ALL RIGHTS RESERVED",
-    tagline: "Fullstack Web Developer & AI/ML Enthusiast pushing the boundaries of web engineering and AI integration. Crafting premium digital experiences with precision.",
+    tagline: "Fullstack Web Developer & Data Engineering Enthusiast building scalable web systems, data pipelines, and reliable server infrastructure.",
     status: "All Systems Operational",
     credit: "Designed and Engineered by leapwithluvi.",
     discipline1: "Web Engineering",
-    discipline2: "AI / Machine Learning"
+    discipline2: "Data Science & Engineering"
   },
   hero: {
     title: "Luvi Aprilyansyah Gabriel.",
@@ -60,18 +60,18 @@ export const en = {
     description: "A high-performance architecture built with the best tools in the industry.",
     frontend: "Front-End",
     backend: "Back-End",
-    aiml: "AI & ML",
+    data: "Data & Engineering",
     infra: "Infrastructure",
     frontendDesc: "Crafting immersive user interfaces with a focus on pixel-perfection, motion design, and responsive architecture.",
     backendDesc: "Architecting robust server-side systems, scalable APIs, and secure database schemas for high-concurrency applications.",
-    aimlDesc: "Implementing intelligent systems through neural networks, computer vision, and data-driven predictive modeling.",
-    infraDesc: "Orchestrating cloud environments, CI/CD pipelines, and automated testing for reliable software delivery.",
+    dataDesc: "Designing reliable data workflows, exploratory data analysis, statistical visualization, and structured database pipelines.",
+    infraDesc: "Managing Linux servers, containerization, observability with Grafana & Prometheus, and reliable software deployment.",
     filters: {
       all: "All",
       web: "Web",
-      ai_ml: "AI / ML",
       data_science: "Data Science",
-      data_engineer: "Data Engineer"
+      data_engineer: "Data Engineer",
+      infra: "Infrastructure"
     }
   },
   testimonials: {
@@ -98,6 +98,13 @@ export const en = {
     badge: "Career Journey",
     title: "Work & Experience",
     description: "A documented trail of my professional evolution, focusing on building high-performance systems and exploring the boundaries of AI integration in modern web architectures.",
+    bhayangkara: {
+      detail1: "Custom SIMRS Khanza Development: Building and customizing SIMRS Khanza features and modules tailored to hospital operational and clinical requirements.",
+      detail2: "SIMRS Application Support: Handling troubleshooting, incident resolution, and daily technical assistance for SIMRS users across hospital units.",
+      detail3: "Server & Monitoring Infrastructure: Building, configuring, and maintaining servers, as well as deploying server monitoring dashboards using Grafana and Prometheus.",
+      detail4: "IT Support & Technical Operations: Supporting hospital hardware and infrastructure including CCTV installation, printer troubleshooting, and general technical issues.",
+      summary: "Delivering end-to-end hospital IT solutions spanning custom SIMRS Khanza engineering, application support, server & monitoring infrastructure, and on-site IT support."
+    },
     rivolta: {
       detail1: "Enterprise CMS Development: Building backend architecture using Node.js, Express.js, and Prisma ORM. Implementing RBAC systems for user access management and ensuring data integrity for dynamic content assets.",
       detail2: "SaaS Platform Development: Responsible for developing end-to-end features (frontend & backend) using React.js and Express.js, ensuring responsive and scalable application performance.",
@@ -105,10 +112,27 @@ export const en = {
       summary: "Gained hands-on experience in full-stack development, strengthening skills in modern web to deliver high-quality software solutions."
     }
   },
+  ventures: {
+    badge: "Founded & Built",
+    title: "Ventures & Initiatives",
+    description: "Independent products and client-facing digital studios I founded and actively run end-to-end.",
+    statusActive: "Active",
+    visitWebsite: "Visit Website",
+    kisah: {
+      category: "Startup · SaaS Product",
+      role: "Founder & Solo Developer",
+      description: "A web-based writing editor for novelists and serialized web-fiction authors featuring an automated Lore Bible and a citation-grounded AI Continuity Checker."
+    },
+    altareka: {
+      category: "Web Development Studio",
+      role: "Founder & Lead Engineer",
+      description: "End-to-end custom web development studio serving SMEs to enterprise corporations — delivering company profiles, landing pages, and tailored business web applications."
+    }
+  },
   certificates: {
     badge: "Verifiable Skills",
     title: "Certifications",
-    description: "A collection of my validated expertise from global industry leaders, spanning across Machine Learning, AI, and Fullstack Engineering."
+    description: "A collection of my validated expertise from global industry leaders, spanning across Data Science, Cloud, and Fullstack Engineering."
   },
   contact: {
     badge: "Reach Out",

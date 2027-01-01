@@ -24,7 +24,7 @@ export const profile: Profile = {
   // --- Basic Identity ---
   name: "Luvi Aprilyansyah Gabriel",
   logoName: "leapwithluvi",
-  title: "Fullstack Web Developer & AI/ML Enthusiast",
+  title: "Fullstack Web Developer & Data Engineer",
   image: "/images/profile/image.png",
   resumeUrl: "/docs/CV_Luvi Aprilyansyah Gabriel_Fullstack Web Developer.pdf",
  
